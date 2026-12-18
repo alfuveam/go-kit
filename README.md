@@ -7,3 +7,4 @@ Shared Go infrastructure packages used across `alfuveam` services:
 - `httpx` — client IP extraction (`RealIP`) behind trusted proxies.
 - `turnstile` — fail-closed Cloudflare Turnstile verification with hostname/action validation.
 - `captcha` — self-hosted image CAPTCHA generator and in-memory store.
+- `idempotency` — `X-Idempotency-Key` HTTP middleware with `PostgresStore`, `MemoryStore`, replay protection, and per-user gateway key derivation.
